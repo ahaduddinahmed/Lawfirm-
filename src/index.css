@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom gold colors from the mock-up */
+  --color-gold-50: #fbf7f0;
+  --color-gold-100: #f4ebd6;
+  --color-gold-200: #dfc89d;
+  --color-gold-300: #c8a46f;
+  --color-gold-400: #b99257;
+  --color-gold-500: #b28a4c;
+  --color-gold-600: #936e38;
+  --color-gold-700: #735328;
+
+  /* Deep legal navy blues */
+  --color-navy-50: #f4f6f8;
+  --color-navy-100: #eaeef2;
+  --color-navy-800: #192a3e;
+  --color-navy-900: #101c2c;
+  --color-navy-950: #09101b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fafbfc;
+  color: #1a202c;
+  overflow-x: hidden;
+}
+
